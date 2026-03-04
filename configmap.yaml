@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-config
+  namespace: mini-plataforma
+data:
+  index.html: |
+    <h1>Hola Kevin 🚀</h1>
+    <p>Proyecto Kubernetes funcionando</p>

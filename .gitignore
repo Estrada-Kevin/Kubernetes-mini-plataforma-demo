@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Kubernetes secrets locales 
+secrets/
+*.key
+*.pem
+
+# Terraform 
+.terraform/
+*.tfstate
+*.tfstate.backup
